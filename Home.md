@@ -1,2 +1,1 @@
-Welcome to the jaqwebsite.github.io wiki!
-current status: being done
+website status: being done 网站
